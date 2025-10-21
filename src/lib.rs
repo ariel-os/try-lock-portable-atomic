@@ -12,7 +12,7 @@
 //!
 //! ```
 //! use std::sync::Arc;
-//! use try_lock::TryLock;
+//! use try_lock_portable_atomic::TryLock;
 //!
 //! // a thing we want to share
 //! struct Widget {

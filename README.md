@@ -1,3 +1,14 @@
+# Soft fork: TryLock with Portable Atomics
+
+This repository and the crate try-lock-portable-atomics is a soft fork of the [try-lock](https://github.com/seanmonstar/try-lock) crate.
+
+This fork *only* applies [PR #11](https://github.com/seanmonstar/try-lock/pull/11) and the necessary metadata changes;
+otherwise, it tracks upstream 1:1.
+
+Original README below.
+
+---
+
 # TryLock
 
 - [Crates.io](https://crates.io/crates/try-lock)
